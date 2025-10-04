@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+	<privapp-permissions package="com.iamcod3x.privacypeek">
+	    <permission name="android.permission.GET_APP_OPS_STATS"/>
+	    <permission name="android.permission.PACKAGE_USAGE_STATS"/>
+	    <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+	    <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+	</privapp-permissions>
+</permissions>
